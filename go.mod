@@ -1,3 +1,5 @@
-module github.com/luxfi/go-bip39
+module github.com/bisoncraft/go-bip39
 
-go 1.25.5
+go 1.24.0
+
+require golang.org/x/crypto v0.47.0
